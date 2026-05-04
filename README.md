@@ -1,51 +1,47 @@
-# AI Landscape Design Project Template
+# Charmonye Landkit
 
-This folder is a copyable template for running a landscape design project from site survey to client delivery, including documentation, implementation estimate, phasing, and final AI visualizations.
+A simple folder template for running a landscape design project with an AI agent.
 
-This master template must stay clean. Do not use it as an active client project. Real projects are created by copying this folder into `projects/<project_code>/`.
+It helps a designer keep photos, measurements, client wishes, AI concepts, approvals, documentation, estimates, and final delivery in one clear workflow.
 
-The core idea is to separate input data, working hypotheses, AI generations, approved decisions, and final deliverables. The agent must see not just a pile of images, but a decision history: source, concept, prompt, selection, and client approval.
+## How To Use It
 
-## How To Use
+1. Download or clone this repository.
+2. Make a copy of the whole folder for a real client project.
+3. Open the copied folder in your AI agent tool.
+4. Tell the agent:
 
-1. Copy `template` into a concrete project folder.
-2. Open `START_HERE.md`.
-3. The agent reads `AGENTS.md`, `FLOW.md`, and `SKILLS_INDEX.md`.
-4. On a new device, the agent reads `TECHNICAL_READINESS.md` and clarifies technical context without scripts or mandatory commands.
-5. At kickoff, the agent uses `skills/project-kickoff-guide/SKILL.md`.
-6. Fill `PROJECT_INDEX.md` and `00_project_admin/PROJECT_CARD.md`.
-7. Place raw photos, measurements, questionnaires, and references into folders `01-03`.
-8. Prepare the AI-ready base plan in `02_base_plan/04_ai_ready_base`.
-9. Create several concept directions in `04_ai_concepts/01_concept_variants`.
-10. Log prompts and outputs in `04_ai_concepts/02_generation_batches`.
-11. Select client-facing options in `04_ai_concepts/03_shortlist`.
-12. After approval, record the final direction in `05_client_approval/03_approved_direction`.
-13. Produce working documentation in `06_design_documentation`.
-14. For a full project, estimate implementation in `07_estimate_and_phasing` and produce final visualizations in `08_final_visualization`.
+```text
+We are starting a new landscape project. Read START_HERE.md and guide me.
+```
 
-## Project Packages
+5. Add the files you already have:
+   - site photos;
+   - measured plan or CAD/Archicad export;
+   - client questionnaire or notes;
+   - references from the client.
 
-Express project: AI sketches plus either a dimensioned general plan or a planting plan.
+The agent should then ask a few questions, fill the project files, and tell you the next step.
 
-Basic project: AI sketches plus basic documentation: general plan, paving scheme, lighting scheme, planting plan.
+## Important
 
-Full project: AI sketches plus full working documentation, final garden visualization, material estimate, labor cost range, and implementation phasing.
+Do not work directly in the master template if you want to keep it clean. Copy it first, then use the copy for a real client.
 
-## Important Rule
+## What The Agent Reads
 
-Do not store a single `final_final_v3.png` without context. Every visual must have:
+- `START_HERE.md` - first instruction for project start.
+- `AGENTS.md` - agent rules.
+- `FLOW.md` - stage-by-stage workflow.
+- `SKILLS_INDEX.md` - local skills available to the agent.
 
-- source base plan;
-- concept;
-- prompt;
-- service/model;
-- generation date;
-- selection or rejection reason.
+## Models And Tools
 
-## Skills
+No specific model is required by this template.
 
-The `skills/` folder contains short project-local agent skills. It is not a library of general text. Each skill is used by stage: kickoff, photos, PDF, AI concepts, documentation, presentation, web research, materials, and pricing.
+Use any AI agent that can read and edit files in a folder. For image generation or visual editing, use the AI image service you already work with. The agent should help you prepare prompts, inputs, logs, and selected results.
 
-## Navigation
+## What This Is Not
 
-`FLOW.md` is the main stage graph. If it is unclear where to place a file or what the next stage is, start there.
+This is not a software app and not an automatic design generator.
+
+It is a clean working structure for a designer and an AI agent to run a landscape project without losing context.

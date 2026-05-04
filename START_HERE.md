@@ -1,12 +1,12 @@
 # Start Here
 
-This template is copied into a new landscape project folder. An agent is expected to work inside the folder and guide the designer through the process.
+This file is for the AI agent working inside a copied client project folder.
 
-If this file is still inside the master `template/` folder, stop before adding client data. Create a project copy first: `projects/<project_code>/`.
+If this is still the master template, stop before adding client data. First make a copy of the folder for the real project.
 
-## What To Tell The Agent
+## First Message To The Agent
 
-At project start, the designer can write in their own language, for example:
+The designer can write in any language:
 
 ```text
 We are starting a new landscape project. Guide me through the start.
@@ -18,36 +18,21 @@ or:
 I have photos, measurements, and first client wishes. Review the project and tell me the next step.
 ```
 
-The agent must read `AGENTS.md` and `FLOW.md`, use `skills/project-kickoff-guide/SKILL.md`, and guide the project with questions.
+## Agent Must Do
 
-If this is the first time the project is opened on the designer's device, the agent must also use `skills/technical-readiness/SKILL.md` and help understand the technical context without scripts: inspect accessible files, ask permission to inspect needed folders/files, and suggest a practical processing path.
+1. Read `AGENTS.md` and `FLOW.md`.
+2. Use `skills/project-kickoff-guide/SKILL.md`.
+3. If file processing is needed, use `skills/technical-readiness/SKILL.md`.
+4. Ask only 1-3 questions at a time.
+5. Fill the relevant project files.
+6. Keep `99_project_logs/HANDOFF.md` and `99_project_logs/WORK_LOG.md` updated after meaningful work.
 
-## What The Designer Should Prepare
+## Useful Files From The Designer
 
-Minimum useful inputs:
+- Site photos.
+- Measured plan or CAD/Archicad export.
+- Client questionnaire, voice notes, or chat notes.
+- Client references.
+- Service package: express, basic, or full.
 
-- site photos after the visit;
-- measured plan or Archicad/CAD export/photo;
-- questionnaire or voice/text client wishes;
-- client references, if available;
-- service package: express, basic, or full.
-
-The project can still start if some inputs are missing. The agent must record gaps and say what to collect next.
-
-## First Start Output
-
-After the kickoff pass, these files should be filled or partially filled:
-
-- `PROJECT_INDEX.md`;
-- `00_project_admin/PROJECT_CARD.md`;
-- `03_client_context/BRIEF.md`;
-- `03_client_context/SITE_ANALYSIS.md`;
-- `99_project_logs/HANDOFF.md`;
-- `99_project_logs/WORK_LOG.md`.
-
-The agent must also formulate:
-
-- 3-7 site use scenarios;
-- missing data list;
-- technical constraints and chosen file-processing approaches, if any;
-- next project stage.
+The project can start even if some files are missing. Record the gaps and tell the designer what to collect next.
