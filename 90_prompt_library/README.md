@@ -6,6 +6,7 @@ This is a support folder, not a project stage. It supports `04_ai_concepts` and 
 
 ## Current Prompts
 
+- `photo_to_after_concept_prompt_v3.md` - real site photo to photorealistic after-landscaping concept.
 - `base_plan_to_concept_prompt_v2.md` - recommended compact concept prompt with plan annotation/numbered-zone handling.
 - `base_plan_to_concept_prompt.md` - legacy/full concept sketch prompt from measured base plan, brief, and object list.
 - `house_integration_prompt.md` - AI-ready plan preparation with a realistic house integrated from photo reference.
