@@ -6,7 +6,8 @@ This is a support folder, not a project stage. It supports `04_ai_concepts` and 
 
 ## Current Prompts
 
-- `base_plan_to_concept_prompt.md` - concept sketch generation from measured base plan, brief, and object list.
+- `base_plan_to_concept_prompt_v2.md` - recommended compact concept prompt with plan annotation/numbered-zone handling.
+- `base_plan_to_concept_prompt.md` - legacy/full concept sketch prompt from measured base plan, brief, and object list.
 - `house_integration_prompt.md` - AI-ready plan preparation with a realistic house integrated from photo reference.
 - `object_spec_example.md` - object specification example for prompts.
 
