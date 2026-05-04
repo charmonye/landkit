@@ -32,6 +32,7 @@ Do not work directly in the master template if you want to keep it clean. Copy i
 - `START_HERE.md` - first instruction for project start.
 - `AGENTS.md` - agent rules.
 - `FLOW.md` - stage-by-stage workflow.
+- `BUSINESS_ARCHITECTURE.md` - business logic behind the folder structure.
 - `SKILLS_INDEX.md` - local skills available to the agent.
 
 ## Models And Tools
