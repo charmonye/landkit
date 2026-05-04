@@ -40,6 +40,17 @@ No specific model is required by this template.
 
 Use any AI agent that can read and edit files in a folder. For image generation or visual editing, use the AI image service you already work with. The agent should help you prepare prompts, inputs, logs, and selected results.
 
+
+## Customize It
+
+To adapt the kit to your studio, read `CUSTOMIZE.md`.
+
+Use it for adding your tools, local skills, service packages, references, and versioning rules.
+
+## Version
+
+Current version is stored in `VERSION`. Changes are listed in `CHANGELOG.md`.
+
 ## What This Is Not
 
 This is not a software app and not an automatic design generator.
