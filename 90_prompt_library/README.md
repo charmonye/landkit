@@ -1,0 +1,22 @@
+# 90_prompt_library - Prompt Library
+
+This folder stores reusable prompts. A library prompt can be used as a base, but `GENERATION_LOG.md` must still store the actual version sent to a service.
+
+This is a support folder, not a project stage. It supports `04_ai_concepts` and `08_final_visualization`.
+
+## Current Prompts
+
+- `base_plan_to_concept_prompt.md` - concept sketch generation from measured base plan, brief, and object list.
+- `house_integration_prompt.md` - AI-ready plan preparation with a realistic house integrated from photo reference.
+- `object_spec_example.md` - object specification example for prompts.
+
+## Rule
+
+Prompts in this folder are a base, not the final command. Before generation, the agent must adapt them to the specific site, concept, object list, and client constraints.
+
+## Do Not Store Here
+
+- Client photos.
+- Raw AI generations.
+- Approved decisions for a specific project.
+- Actual prompts sent to services without recording them in `04_ai_concepts/GENERATION_LOG.md`.

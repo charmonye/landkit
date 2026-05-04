@@ -1,0 +1,33 @@
+# Keep folder structure.
+!**/.gitkeep
+
+# Raw media and heavy exports should live in the project workspace, not in git history.
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.webp
+*.heic
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.pdf
+*.dwg
+*.dxf
+*.pln
+*.pla
+*.rvt
+*.skp
+*.psd
+*.ai
+
+# Allow lightweight documentation and indexes.
+!*.md
+!*.txt
+!*.csv
+!*.json
+!*.yaml
+!*.yml
+
