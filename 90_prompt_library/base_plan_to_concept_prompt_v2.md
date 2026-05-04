@@ -18,13 +18,12 @@ Create one cohesive landscape concept as a professional top-down master plan ren
 
 The plan may contain text labels, numbers, simple rectangles, color zones, arrows, or rough marks. Treat them as design instructions for that area.
 
-- Text labels name what should be designed there.
+- Text labels name what must be designed in that zone.
 - Numbers refer to the accompanying prompt/specification and may describe a point, direction, or broader area.
-- Rough rectangles/zones mark approximate placement, not final graphic style.
-- Do not copy labels, numbers, or placeholder rectangles as the final design object.
-- Convert annotations into realistic landscape elements.
-
-Example: if a zone is labeled "basketball court / rubber surface", design a real sports surface with hoop, safe clearance, material texture, and integration with paths/planting. Do not leave a flat labeled box.
+- Rough rectangles, color fills, arrows, and simple marks define approximate placement or intent, not final visual style.
+- If a zone is explicitly marked on the sketch, the final concept must include a real design solution in that zone.
+- Remove or visually replace all instruction markers from the final result: labels, numbers, placeholder rectangles, arrows, and rough marks must not remain as graphic annotations.
+- Convert annotations into realistic landscape elements that fit the site and concept.
 
 ### 2. Keep the measured base reliable
 
@@ -83,7 +82,7 @@ Generate one unified concept option where annotated areas and requested objects 
 
 Before accepting the result, verify:
 
-- annotations were interpreted as instructions, not copied as labels;
+- annotations were interpreted as design instructions and removed/replaced in the final visual;
 - numbered zones match the prompt/specification;
 - house, boundaries, entry, and permanent structures stayed in place;
 - objects are connected into a coherent landscape;
