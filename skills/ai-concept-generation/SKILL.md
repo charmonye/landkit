@@ -34,6 +34,31 @@ In `04_ai_concepts/SHORTLIST.md`, record:
 - which elements are mood-only;
 - risks and caveats.
 
+## Review Against Source Material
+
+Treat AI concept images as visual hypotheses until they are checked against source material.
+
+For each useful-looking result, review:
+
+- house and permanent structures: stayed recognizable / drifted / invented;
+- site boundaries, entry, parking, and main routes: preserved / unclear / broken;
+- existing trees, utilities, service access, and technical zones: preserved / hidden / removed / invented;
+- measured base and proportions: plausible / needs dimension check / visibly wrong;
+- client brief: supports requested scenarios / partially supports / conflicts;
+- site analysis: respects sun, shade, slope, water, privacy, and neighbor constraints / unclear / conflicts;
+- buildability: useful concept direction / mood-only / cannot be accepted without redesign.
+
+Do not evaluate only by visual quality. A beautiful image can be rejected if it breaks the site, and a flawed image can still provide one useful idea.
+
+Use precise status language:
+
+- `source-aligned` - can move to shortlist with normal caveats;
+- `direction-only` - useful idea, but geometry or source fit needs redesign;
+- `mood-only` - useful atmosphere, not a project solution;
+- `reject` - conflicts with source material or cannot be checked safely.
+
+Do not call an AI result a final project, working plan, or approved design until it passes source review and designer approval.
+
 ## Output
 
 - 3-5 written concepts.

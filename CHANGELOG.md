@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.2 - 2026-05-07
+
+Source-reading and cross-layer review improvements.
+
+Includes:
+
+- added cross-reference layer checks to `project-kickoff-guide`;
+- added site photo reading principles to `photo-intake-processing`;
+- added source-material review rules for AI concept images in `ai-concept-generation`.
+
 ## 0.4.1 - 2026-05-05
 
 Technical readiness clarification.

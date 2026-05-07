@@ -24,9 +24,31 @@ Guide the designer from "we have a client, photos, measurements, or first contex
 3. Formulate a short project brief: client, site, agreed service scope, main goal, constraints.
 4. Create 3-7 BDD-style site scenarios in the format "When..., the client should..., so that...".
 5. Create an SDD sketch: zones, routes, privacy, water/slope, materials, planting, phasing, AI artifacts.
-6. Find gaps: missing photos, measurements, client answers, or decisions.
-7. Update relevant Markdown files if the user provided data.
-8. Suggest the next minimum step. If data is insufficient, ask no more than 3 questions.
+6. Cross-reference available layers: photos, measured base, questionnaire, references, site notes, and first AI visuals if present.
+7. Find gaps: missing photos, measurements, client answers, source conflicts, or decisions.
+8. Update relevant Markdown files if the user provided data.
+9. Suggest the next minimum step. If data is insufficient, ask no more than 3 questions.
+
+## Cross-Reference Layers
+
+Use this step only with the materials that are actually present. Do not invent missing layers and do not block the whole kickoff because one layer is absent.
+
+Compare:
+
+- photos vs measured base: visible structures, entries, boundaries, trees, utilities, routes, problem zones;
+- photos vs client brief: wishes that fit the visible site and wishes that may conflict with access, shade, slope, privacy, or maintenance;
+- measured base vs client brief: requested zones that may be too large, poorly connected, or placed in conflict with existing objects;
+- references vs site facts: ideas that are useful as mood and ideas that would need adaptation to the real site;
+- first AI visuals vs source material: what stayed true, what drifted, what was invented, and what may still be useful as a direction.
+
+Record the result as:
+
+- confirmed alignment;
+- conflict or contradiction;
+- unknown / needs_check;
+- next verification action.
+
+Do not turn this into final design judgment. The goal is to protect project memory before the next step.
 
 ## Starter Questions
 
@@ -63,6 +85,7 @@ SDD describes the design solution: how layout, surfaces, planting, engineering, 
 - Short brief.
 - BDD scenarios.
 - SDD sketch.
+- Cross-layer conflicts and confirmations when more than one source layer is present.
 - Missing data list.
 - One next step.
 - Updated starter files if new data was provided.

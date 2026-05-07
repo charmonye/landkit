@@ -25,6 +25,31 @@ Make site photo capture useful for analysis and AI: preserve originals, select u
 - If photos need compression, keep a copy and preserve the source link.
 - If the angle is unclear, mark it as `needs_orientation` instead of guessing confidently.
 
+## Site Reading Principles
+
+When describing photos, protect the difference between observation and interpretation.
+
+- Describe what is visible before suggesting what it may mean.
+- Separate facts from hypotheses.
+- Mark uncertainty with `likely`, `possible`, `unclear`, or `needs_check`.
+- Do not make exact dimensional conclusions from photos alone.
+- Do not treat temporary objects, loose materials, parked cars, or construction clutter as permanent without confirmation.
+- Do not ignore utility, maintenance, drainage, access, storage, and service zones because they are visually unattractive.
+- Look for repeated objects across multiple angles before linking photos to the same zone.
+- Mark anything that must be checked against the measured base, site notes, or a repeat site visit.
+
+Use cautious wording:
+
+```text
+The photo suggests a narrow passage along the fence. Check against measurements.
+```
+
+Avoid unsupported conclusions:
+
+```text
+Planting is impossible here.
+```
+
 ## Output
 
 - Updated `PHOTO_INDEX.md`.
