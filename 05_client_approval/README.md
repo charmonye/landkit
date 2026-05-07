@@ -4,6 +4,12 @@
 
 Show selected options to the client and record which direction they approved. This is the transition from hypotheses to design work.
 
+## Compact Gate
+
+- Entry: shortlist exists, client-facing materials are prepared, and option logic can be explained.
+- Output: approval record states what was chosen, what was rejected, and what still needs clarification before documentation.
+- Stop if missing: there is no recorded client decision, feedback is only in chat memory, or the next stage would need to guess the approved direction.
+
 ## Input
 
 - `SHORTLIST.md` from `04_ai_concepts`.

@@ -2,7 +2,9 @@
 
 A simple folder template for running a landscape design project with an AI agent.
 
-It helps a designer keep photos, measurements, client wishes, AI concepts, approvals, documentation, estimates, and final delivery in one clear workflow.
+It helps a designer keep photos, measurements, client wishes, AI concepts, approvals, documentation, estimates, and reviewed delivery materials in one clear workflow.
+
+The exact service scope is defined by the studio for each client project. Do not hard-code default package names or assume that every copied project includes the same downstream stages.
 
 ## How To Use It
 
@@ -46,7 +48,7 @@ Use any AI agent that can read and edit files in a folder. For image generation 
 
 To adapt the kit to your studio, read `CUSTOMIZE.md`.
 
-Use it for adding your tools, local skills, service packages, references, and versioning rules.
+Use it for adding your tools, local skills, studio-defined service scopes, references, and versioning rules.
 
 ## Version
 
@@ -55,5 +57,7 @@ Current version is stored in `VERSION`. Changes are listed in `CHANGELOG.md`.
 ## What This Is Not
 
 This is not a software app and not an automatic design generator.
+
+It does not replace professional landscape design tools, CAD/ArchiCAD work, local standards, or designer responsibility for dimensions, quantities, and implementation decisions.
 
 It is a clean working structure for a designer and an AI agent to run a landscape project without losing context.

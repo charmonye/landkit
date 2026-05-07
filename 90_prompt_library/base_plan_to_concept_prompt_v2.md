@@ -1,5 +1,11 @@
 # Prompt v2: Measured Plan To Landscape Concept
 
+## Prompt Metadata
+
+- Works best with: annotated plans with labels, numbers, arrows, rough rectangles, and other instruction marks that must become real landscape zones.
+- Known limits: still depends on a trustworthy base plan; if the object list is complex, a separate specification should be added.
+- Revision notes: compact recommended default for measured-plan concept work where annotation handling matters more than long narrative prompting.
+
 ## Use
 
 Use this prompt to turn a measured 2D site plan into a realistic landscape concept image. The plan may include labels, numbers, rough rectangles, arrows, or text notes that describe intended zones.

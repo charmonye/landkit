@@ -6,6 +6,12 @@ Create several conceptual directions and AI visuals that help the client choose 
 
 This is a hypotheses stage. Its goal is not a working project, but a meaningful direction choice.
 
+## Compact Gate
+
+- Entry: AI-ready base, brief, site analysis, and selected site visuals are available or their gaps are explicitly recorded.
+- Output: logged generations, explainable concept options, and a shortlist ready for client discussion.
+- Stop if missing: concepts are only images without written logic, prompts/results are not logged, or geometry drift is unmarked.
+
 ## Input
 
 - AI-ready base from `02_base_plan/04_ai_ready_base`.
@@ -39,7 +45,7 @@ This is a hypotheses stage. Its goal is not a working project, but a meaningful 
 
 - 3-5 written concepts.
 - Raw AI outputs sorted by batch.
-- `GENERATION_LOG.md` records inputs, prompts, services, and results.
+- `GENERATION_LOG.md` records inputs, exact prompts, service settings, results, selection reasons, and geometry risks.
 - `SHORTLIST.md` contains 5-7 client options with comments.
 
 ## Goes Next To

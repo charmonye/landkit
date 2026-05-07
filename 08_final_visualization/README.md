@@ -4,6 +4,12 @@
 
 Produce final realistic visualizations based on the approved and documented project. This is not a stage for new concepts.
 
+## Compact Gate
+
+- Entry: approved direction exists, final visualization is in scope, and the project to be shown is already fixed.
+- Output: selected renders clearly show the approved project and are separated from failed raw generations.
+- Stop if missing: renders introduce new layout decisions, documentation is unresolved, or camera views are not planned.
+
 ## Input
 
 - Approved direction from `05_client_approval`.

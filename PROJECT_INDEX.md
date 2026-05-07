@@ -1,17 +1,35 @@
 # Project Index
 
-## Status
+This file owns the current project status. Keep it short enough to scan before opening detailed stage files.
+
+Do not put methodology or agent rules here. Use `AGENTS.md` for rules and `FLOW.md` for stage transitions.
+
+## Dashboard
+
+- Current stage:
+- Last meaningful update:
+- Next action:
+- Main blockers:
+- Scope status:
+- Delivery target:
+
+## Project Snapshot
 
 - Project code:
 - Client:
 - Site / address:
 - Site area:
-- Project package: express / basic / full
-- Current stage:
 - Responsible designer:
 - Responsible agent:
 - Start date:
 - Deadline:
+
+## Scope Snapshot
+
+- Service scope:
+- Service scope source:
+- Included deliverables:
+- Explicitly outside scope:
 
 ## Quick Links
 
@@ -34,24 +52,23 @@
 - Estimate and phasing: `07_estimate_and_phasing/ESTIMATE_STRUCTURE.md`
 - Final delivery: `09_delivery/DELIVERY_CHECKLIST.md`
 
-## Stage Checklist
+## Stage Readiness
 
-- [ ] Designer completed the start flow in `START_HERE.md`
-- [ ] Agent checked `FLOW.md`
-- [ ] Agent read current handoff and work log
-- [ ] Agent read `AGENTS.md` and selected the relevant skill
-- [ ] Technical constraints are understood and recorded
-- [ ] Site visit and photo capture are complete
-- [ ] Measured plan is received
-- [ ] AI-ready base plan is prepared
-- [ ] Client questionnaire and interview notes are collected
-- [ ] Client references are interpreted
-- [ ] Site analysis is filled
-- [ ] Concepts are described in words
-- [ ] AI visuals are generated
-- [ ] Shortlist is prepared
-- [ ] Client selected the direction
-- [ ] Project documentation is ready
-- [ ] Estimate and phasing are ready, if full project
-- [ ] Final visualizations are ready, if full project
-- [ ] Client delivery package is assembled
+Use statuses: `not_started`, `in_progress`, `ready`, `blocked`, `not_in_scope`.
+
+| Stage | Status | Note |
+|---|---|---|
+| `00_project_admin` |  |  |
+| `01_site_survey` |  |  |
+| `02_base_plan` |  |  |
+| `03_client_context` |  |  |
+| `04_ai_concepts` |  |  |
+| `05_client_approval` |  |  |
+| `06_design_documentation` |  |  |
+| `07_estimate_and_phasing` |  |  |
+| `08_final_visualization` |  |  |
+| `09_delivery` |  |  |
+
+## Open Decisions
+
+- 

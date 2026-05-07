@@ -6,6 +6,12 @@ Capture the site as it currently exists after the visit: photos, video, field no
 
 This is a facts stage. Do not design the final concept here.
 
+## Compact Gate
+
+- Entry: site visit materials exist or a missing-materials list is already known.
+- Output: `PHOTO_INDEX.md` identifies key frames, and missing angles or measurements are visible.
+- Stop if missing: there are no usable site visuals, no boundary/entry evidence, or no way to tell what still needs to be photographed.
+
 ## Input
 
 - Site visit.

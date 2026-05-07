@@ -2,7 +2,13 @@
 
 ## Stage Purpose
 
-Produce working project documentation based on the approved direction. This is the stage of exact decisions: dimensions, materials, planting, lighting, paving, structures.
+Produce working project documentation based on the approved direction and the studio's agreed scope for this client. This is the stage of exact decisions, not a predefined package model.
+
+## Compact Gate
+
+- Entry: approved direction, measured/CAD base, and documentation scope are recorded.
+- Output: checked drawings/specifications match both the approved concept and the agreed documentation scope.
+- Stop if missing: approval is not fixed, geometry source is unclear, or included documentation items are still undefined.
 
 ## Input
 
@@ -24,11 +30,11 @@ Produce working project documentation based on the approved direction. This is t
 
 ## Main Working File
 
-- `DOCUMENTATION_CHECKLIST.md` - documentation scope by service package.
+- `DOCUMENTATION_CHECKLIST.md` - documentation scope agreed for this project.
 
 ## Stage Output
 
-- General plan and working schemes according to service scope.
+- Working documentation according to the agreed service scope.
 - Materials and specifications, if included.
 - Quantities and schedules that can be passed to estimate.
 - Reviewed `DOCUMENTATION_CHECKLIST.md`.
@@ -45,6 +51,7 @@ AI visuals do not replace working drawings. All dimensions, quantities, and spec
 
 ## Done When
 
-- Documentation scope matches the service package.
+- Documentation scope matches the agreed service scope.
+- The checklist records only this project's agreed items, not default studio service variants.
 - All plans are consistent with each other.
 - There are no unrecorded mismatches between approved concept and working drawings.

@@ -4,13 +4,15 @@ This kit is meant to be adapted to your studio. Keep changes small and practical
 
 ## What You Can Customize
 
-- Service packages and documentation scope.
+- Service scopes and documentation depth.
 - Folder names if your team uses different stage names.
 - Project card fields.
 - Client brief questions.
 - Prompt templates in `90_prompt_library/`.
 - Local agent skills in `skills/`.
 - Reference examples in `91_references/`.
+
+Define service scope in a way that fits your studio, but keep it as recorded project data in `PROJECT_CARD.md`, documentation checklists, and delivery notes. Do not hard-code shared `express/basic/full` package logic into the reusable template unless that naming is truly part of your studio's permanent system.
 
 ## Add Your Tools
 

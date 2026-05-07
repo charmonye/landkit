@@ -14,6 +14,24 @@ The agent must not promise file processing until it understands:
 - whether a manual, service-based, or software-based workaround is needed;
 - where the result should be saved and how it links to the source.
 
+## Optional Agent Adapter Layer
+
+Charmonye Landkit is file-first by default. It must stay usable by a designer and an AI assistant without a backend, bot, database, or custom automation.
+
+The same folder structure can later become a working memory layer for a separate agent adapter. Such an adapter may connect the kit to Telegram, another messenger, a local desktop agent, studio automation, CAD/export tools, or a custom agent such as Claude, Hermes, or another orchestration layer.
+
+If developed, the adapter should use the kit as its project memory and workflow contract:
+
+- read `PROJECT_INDEX.md` to understand current status;
+- read and update `99_project_logs/HANDOFF.md` and `99_project_logs/WORK_LOG.md`;
+- read stage README files before acting in a stage;
+- update `BRIEF.md`, `SITE_ANALYSIS.md`, `GENERATION_LOG.md`, `SHORTLIST.md`, and other stage files only when the incoming information belongs there;
+- keep raw files, selected files, approvals, and delivery materials separated according to the folder rules.
+
+This integration is optional and intentionally not implemented in the base kit. Agent adapters belong to a separate layer so studios can develop their own interface and automation without making the portable template harder to use.
+
+Do not treat possible future adapters as a reason to add mandatory commands, scripts, APIs, or messenger-specific assumptions to the base template.
+
 ## How To Discover Technical Context
 
 Do not ask the designer: "Which PDF/OCR/video tools do you have installed?" That is a bad question. The designer may not know.

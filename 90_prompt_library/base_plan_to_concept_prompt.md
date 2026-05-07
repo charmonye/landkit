@@ -1,5 +1,11 @@
 # Prompt: Measured Plan To Concept Sketch
 
+## Prompt Metadata
+
+- Works best with: full-context concept generation from a measured plan when the designer needs space for detailed scenarios, constraints, and object lists.
+- Known limits: verbose prompts can blur priorities; weaker than `v2` when the sketch relies heavily on numbered zones or rough annotations.
+- Revision notes: legacy full-context base prompt kept for projects where richer narrative context helps more than compact instruction format.
+
 ## Purpose
 
 Generate a presentation-level AI sketch from a 2D measured plan, site photos, client brief, and object list.

@@ -6,6 +6,12 @@ Create the accurate site base: CAD/Archicad source, clean plan for design work, 
 
 This is the geometry stage. AI may help visually prepare the plan, but it must not change dimensions or permanent object positions.
 
+## Compact Gate
+
+- Entry: measurements, sketch, or CAD source exist; key site geometry and permanent objects are identifiable.
+- Output: one current clean plan, one current AI-ready base, and a clear source of geometry truth.
+- Stop if missing: dimensions are unverified, boundaries/house position are unclear, or AI-ready files replaced the measured source.
+
 ## Input
 
 - Measurements and CAD/Archicad files.

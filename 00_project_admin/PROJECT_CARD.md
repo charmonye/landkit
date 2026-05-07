@@ -17,12 +17,15 @@
 - Budget constraints:
 - Implementation deadline constraints:
 
-## Service Package
+## Service Scope
 
-- Project type: express / basic / full
+- Studio scope label (optional):
+- Scope source:
 - Design fee:
 - Design timeline:
-- Included scope:
+- Included deliverables:
+- Explicitly outside scope:
+- Scope impact on later stages:
 
 ## Working Inputs
 

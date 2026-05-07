@@ -21,7 +21,7 @@ Generate managed concepts from measured plan, brief, site analysis, and designer
 
 1. Run a separate batch for each concept.
 2. Use prompts from `90_prompt_library` as a base, but save the actual prompt.
-3. Record each batch in `04_ai_concepts/GENERATION_LOG.md`.
+3. Record each batch in `04_ai_concepts/GENERATION_LOG.md`: source files, exact prompt, service/model, settings, result files, selection reason, geometry risks.
 4. Check: boundaries, house, entry, permanent structures, utilities, proportions.
 5. Reject options where AI broke geometry even if they look attractive.
 

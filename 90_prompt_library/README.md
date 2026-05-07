@@ -4,6 +4,12 @@ This folder stores reusable prompts. A library prompt can be used as a base, but
 
 This is a support folder, not a project stage. It supports `04_ai_concepts` and `08_final_visualization`.
 
+Each prompt file carries three compact metadata fields:
+
+- `Works best with` - when to choose this prompt first;
+- `Known limits` - when the prompt is likely to fail or need stronger control;
+- `Revision notes` - why this version exists and how it differs from nearby variants.
+
 ## Current Prompts
 
 - `photo_to_after_concept_prompt_v3.md` - real site photo to photorealistic after-landscaping concept.

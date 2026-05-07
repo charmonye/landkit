@@ -1,5 +1,11 @@
 # Prompt v3: Real Site Photo To After Landscape Concept
 
+## Prompt Metadata
+
+- Works best with: one or more strong site photos where the viewpoint must stay recognizable and the task is "show this exact place after landscaping".
+- Known limits: weak for top-down zoning logic, can hide dimension drift outside the visible camera frame, and should not replace plan-based concept work.
+- Revision notes: tuned for same-view after-image generation and stricter preservation of real architecture identity.
+
 ## Use
 
 Use this prompt to transform a real photo of the existing site into a photorealistic "after" concept: the same place after landscape improvement.

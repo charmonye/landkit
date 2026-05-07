@@ -6,6 +6,12 @@ Collect the meaning of the project: who the client is, how the site will be used
 
 This is the reasons stage. It explains why concepts and design decisions should look the way they do.
 
+## Compact Gate
+
+- Entry: at least one client source exists: questionnaire, interview notes, chat, voice note, or interpreted references.
+- Output: `BRIEF.md` and `SITE_ANALYSIS.md` explain goals, constraints, and open client questions.
+- Stop if missing: the agent cannot explain who the project is for, what must be preserved, or what the client is actually choosing between.
+
 ## Input
 
 - Client questionnaire.

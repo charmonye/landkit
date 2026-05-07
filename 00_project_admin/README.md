@@ -4,22 +4,28 @@
 
 This folder stores the management layer of the project: project card, status, decisions, constraints, and agreements. It is not an archive for all files. It explains what is currently happening in the project.
 
+## Compact Gate
+
+- Entry: first contact exists, project/site can be identified, scope source is known or explicitly missing.
+- Output: `PROJECT_CARD.md` shows project frame, current stage, and scope; `DECISIONS.md` stores confirmed decisions.
+- Stop if missing: there is no agreed scope source, no responsible owner, or no way to tell what stage the project is actually in.
+
 ## Input
 
 - First client contact.
-- Service package: express, basic, or full.
+- Agreed service scope.
 - Deadlines, budget frame, responsible people.
 - Any confirmed project decisions.
 
 ## What To Store Here
 
-- `PROJECT_CARD.md` - project, client, service package, and key inputs.
+- `PROJECT_CARD.md` - project, client, service scope, and key inputs.
 - `DECISIONS.md` - confirmed decisions that affect the project.
 
 ## Stage Output
 
 - Clear project status.
-- Recorded frame: client, object, service package, and scope.
+- Recorded frame: client, object, agreed scope, and constraints.
 - Decisions that later stages can rely on.
 
 ## Goes Next To
@@ -29,6 +35,6 @@ This folder stores the management layer of the project: project card, status, de
 
 ## Done When
 
-- Basic project fields are filled.
-- Service package and current stage are clear.
+- Core project fields are filled.
+- Service scope and current stage are clear.
 - Important decisions are in `DECISIONS.md`, not hidden in chat history.

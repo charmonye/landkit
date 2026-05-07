@@ -2,7 +2,13 @@
 
 ## Stage Purpose
 
-Prepare implementation calculation: materials, labor, cost ranges, and stage sequence. This stage is required for a full project and may be simplified for other packages if separately agreed.
+Prepare implementation calculation: materials, labor, cost ranges, and stage sequence. This stage is required only when estimate/phasing is included in the agreed service scope.
+
+## Compact Gate
+
+- Entry: estimate/phasing is in scope, and quantities/specifications are available or their gaps are listed.
+- Output: dated price structure, labor ranges, and implementation stages are understandable to the client and studio.
+- Stop if missing: quantities are not grounded in documentation, prices have no date/source, or the estimate is being presented as a final contractor quote.
 
 ## Input
 
@@ -31,7 +37,7 @@ Prepare implementation calculation: materials, labor, cost ranges, and stage seq
 
 ## Goes Next To
 
-- `09_delivery` - as part of a full project.
+- `09_delivery` - if estimate/phasing is included in the delivery scope.
 - `00_project_admin/DECISIONS.md` - if the estimate changes design decisions.
 
 ## Rule

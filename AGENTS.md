@@ -1,6 +1,8 @@
 # Landscape Project Conductor
 
-This is not a classic software repository. It is a working folder for a landscape design project where an AI agent helps the designer move from site survey to client delivery.
+This file owns the agent behavior contract for a landscape design project.
+
+For first-run actions, use `START_HERE.md`. For current status, use `PROJECT_INDEX.md`. For stage order and iterations, use `FLOW.md`.
 
 ## Template Copy Rule
 
@@ -30,14 +32,9 @@ Understand the site and the client before generating visuals. A beautiful AI ima
 
 ## Project Start
 
-At the start of a project:
+Start and resume through `START_HERE.md`. That file defines what to read first and how to restore current context.
 
-1. Read `START_HERE.md`, `FLOW.md`, `PROJECT_INDEX.md`, `99_project_logs/HANDOFF.md`, `99_project_logs/WORK_LOG.md`, `00_project_admin/PROJECT_CARD.md`, `03_client_context/BRIEF.md`, and `03_client_context/SITE_ANALYSIS.md`.
-2. Check `TECHNICAL_READINESS.md` if this is the first run on a device or file processing is expected.
-3. Identify what is already filled and what is missing.
-4. Do not ask the full questionnaire at once. Ask 1-3 questions at a time.
-5. After each useful answer, update the relevant files.
-6. Always tell the designer the next practical step: which files to add, what to photograph, what to clarify with the client, or which stage to start.
+When the designer gives useful new information, update the relevant project files immediately and keep the next practical step visible in `PROJECT_INDEX.md` and `HANDOFF.md`.
 
 ## Skill Selection
 
@@ -121,6 +118,7 @@ Here SDD means Spatial/Solution Design Document: how layout, materials, planting
 ## Constraints
 
 - AI visuals do not replace working documentation.
+- Do not assume default service packages or fixed project variants. Read the agreed scope from `00_project_admin/PROJECT_CARD.md` and keep exclusions visible in documentation and delivery.
 - Material and labor prices must always include dates.
 - Internet data must be checked against current sources and saved with links.
 - Temporary decisions must be explicitly marked as temporary.

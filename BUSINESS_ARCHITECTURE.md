@@ -8,7 +8,9 @@ A landscape project is not a set of folders. It is a business workflow:
 
 client request -> site facts -> measured base -> client context -> concepts -> approval -> documentation -> estimate -> final delivery.
 
-The template should keep this workflow clear while staying flexible enough for different studios, project packages, and tools.
+The template should keep this workflow clear while staying flexible enough for different studios, service scopes, and tools.
+
+Not every project must go through every downstream stage. The agreed service scope may stop after concepts, approval materials, documentation, or continue into estimate and final visualization. `09_delivery` packages the reviewed result that matches that scope.
 
 ## Universal Minimum vs Adaptable Layer
 
@@ -23,7 +25,7 @@ Do not over-detail the adaptable layer. Describe the rule and let each studio im
 
 | Stage | Universal minimum | Adaptable layer | Business risk if missing |
 |---|---|---|---|
-| `00_project_admin` | Client, site, package, status, confirmed decisions | Pricing model, roles, internal approval rules | Nobody knows what was sold or decided |
+| `00_project_admin` | Client, site, agreed scope, status, confirmed decisions | Pricing model, roles, internal approval rules | Nobody knows what was sold or decided |
 | `01_site_survey` | Raw photos, selected photos, photo index, missing shots | Naming style, video workflow, drone/photo standards | AI and design work rely on weak or lost site facts |
 | `02_base_plan` | CAD/source base, clean plan, AI-ready base, current version | CAD software, export formats, visual cleanup style | Concepts look good but break real geometry |
 | `03_client_context` | Brief, site analysis, interpreted references | Questionnaire depth, interview format, style taxonomy | Project becomes designer fantasy, not client-specific |
@@ -76,6 +78,7 @@ Do not hard-code:
 - one CAD tool;
 - one exact presentation format;
 - one plant/material supplier;
+- one service package model or set of project variants;
 - one studio's full private process.
 
 The template should define the workflow contract. Studios define their local tools and taste.

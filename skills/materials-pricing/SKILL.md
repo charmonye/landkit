@@ -1,6 +1,6 @@
 ---
 name: materials-pricing
-description: Use for full landscape projects when researching material prices, work cost ranges, implementation stages, quantities, and budget assumptions for estimates and phased realization plans.
+description: Use when the agreed service scope includes material prices, work cost ranges, implementation stages, quantities, or budget assumptions for estimates and phased realization plans.
 ---
 
 # Materials Pricing

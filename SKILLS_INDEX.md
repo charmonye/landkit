@@ -12,4 +12,4 @@ Project-local skills live in `skills/<skill-name>/SKILL.md`. The agent reads onl
 | `project-documentation-pack` | After client approval | Reviewed project documentation package |
 | `client-presentation-pack` | Before sending options to the client | Concise presentation with options and caveats |
 | `web-research` | When current data, references, rules, analogs, or suppliers are needed | Source-backed research summary |
-| `materials-pricing` | For full project estimates and implementation phasing | Price table, sources, price date, work range |
+| `materials-pricing` | When the service scope includes estimates and implementation phasing | Price table, sources, price date, work range |

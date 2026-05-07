@@ -1,5 +1,11 @@
 # Object Specification Example For AI Concept
 
+## Prompt Metadata
+
+- Works best with: supplementing measured-plan prompts when requested objects, dimensions, and counts must be stated explicitly.
+- Known limits: not a standalone generation prompt; object lists without concept logic still produce scattered layouts.
+- Revision notes: example structure only; adapt quantities, sizes, and priorities to the specific site before use.
+
 This file shows the object list format that can be inserted into `base_plan_to_concept_prompt.md`.
 
 ## Example

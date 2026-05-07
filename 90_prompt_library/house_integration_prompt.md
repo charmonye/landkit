@@ -1,5 +1,11 @@
 # Prompt: Integrate Real House Into Measured Plan
 
+## Prompt Metadata
+
+- Works best with: preparing an AI-ready base from a schematic measured plan plus a clear house photo/reference.
+- Known limits: poor source photos with strong perspective or hidden roof geometry can produce distorted house substitution; this is a preprocessing prompt, not a final concept prompt.
+- Revision notes: added as a bridge step when the plan needs a more realistic house before concept generation.
+
 ## Purpose
 
 Prepare an AI-ready plan where the schematic house rectangle is replaced with a realistic top-down house based on a photo, without changing site geometry.
