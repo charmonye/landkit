@@ -1,63 +1,50 @@
 # Charmonye Landkit
 
-A simple folder template for running a landscape design project with an AI agent.
+Charmonye Landkit is a reusable folder kit for AI-assisted landscape design projects.
 
-It helps a designer keep photos, measurements, client wishes, AI concepts, approvals, documentation, estimates, and reviewed delivery materials in one clear workflow.
+It provides:
 
-The exact service scope is defined by the studio for each client project. Do not hard-code default package names or assume that every copied project includes the same downstream stages.
+- a clean master project template;
+- local agent contracts and skills;
+- stage-based project workflow;
+- handoff/logging rules for agent continuity;
+- prompt library and reference structure;
+- reviewed delivery folder organization.
 
-## How To Use It
+## Repository Layout
 
-1. Download or clone this repository.
-2. Make a copy of the whole folder for a real client project.
-3. Open the copied folder in your AI agent tool.
-4. Tell the agent:
+- `template/` - master template. Keep clean and reusable.
+- `projects/` - real client projects copied from `template/`.
+- `AGENTS.md` - root agent contract for using the kit.
 
-```text
-We are starting a new landscape project. Read START_HERE.md and guide me.
-```
+## Demo Project
 
-5. Add the files you already have:
-   - site photos;
-   - measured plan or CAD/Archicad export;
-   - client questionnaire or notes;
-   - references from the client.
+`projects/bulgakovo_demo/` is a filled demo used to show the workflow around stage `04_ai_concepts`.
 
-The agent should then ask a few questions, fill the project files, and tell you the next step.
+Treat it as an in-progress example, not as a finished client project. It demonstrates context capture, shortlist logic, and handoff, while documentation and delivery remain intentionally incomplete.
 
-## Important
+## How To Start A Real Project
 
-Do not work directly in the master template if you want to keep it clean. Copy it first, then use the copy for a real client.
+1. Create a short project code, for example `bulgakovo_2026`.
+2. Copy `template/` to `projects/<project_code>/`.
+3. Work only in `projects/<project_code>/`.
+4. Open the copied `START_HERE.md`.
+5. Let the agent run the kickoff flow inside the copied project folder.
 
-## What The Agent Reads
+## Template Rule
 
-- `START_HERE.md` - first instruction for project start.
-- `AGENTS.md` - agent rules.
-- `FLOW.md` - stage-by-stage workflow.
-- `BUSINESS_ARCHITECTURE.md` - business logic behind the folder structure.
-- `SKILLS_INDEX.md` - local skills available to the agent.
+`template/` is not a live client project. It is the master source used to create new projects.
 
-## Models And Tools
+Do not put client photos, measurements, decisions, logs, AI generations, documentation, estimates, or delivery files into `template/`.
 
-No specific model is required by this template.
+## Scope Boundary
 
-Use any AI agent that can read and edit files in a folder. For image generation or visual editing, use the AI image service you already work with. The agent should help you prepare prompts, inputs, logs, and selected results.
+This kit does not replace professional landscape design tools or studio standards. Working drawings, quantities, and implementation documentation still need to be prepared and checked in the designer's normal professional workflow, for example CAD/ArchiCAD and local studio processes.
 
+The kit helps keep context, inputs, AI generations, decisions, checks, and reviewed delivery materials organized so the project does not depend on chat memory.
 
-## Customize It
+## Updating The Kit
 
-To adapt the kit to your studio, read `CUSTOMIZE.md`.
+Template changes are kit maintenance. They are separate from ordinary project work.
 
-Use it for adding your tools, local skills, studio-defined service scopes, references, and versioning rules.
-
-## Version
-
-Current version is stored in `VERSION`. Changes are listed in `CHANGELOG.md`.
-
-## What This Is Not
-
-This is not a software app and not an automatic design generator.
-
-It does not replace professional landscape design tools, CAD/ArchiCAD work, local standards, or designer responsibility for dimensions, quantities, and implementation decisions.
-
-It is a clean working structure for a designer and an AI agent to run a landscape project without losing context.
+If a live project reveals a reusable improvement, record it in that project's `99_project_logs/WORK_LOG.md` and apply it to `template/` only after explicit confirmation.

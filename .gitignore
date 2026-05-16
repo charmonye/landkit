@@ -1,7 +1,12 @@
-# Keep folder structure.
+# Keep structural placeholders.
 !**/.gitkeep
 
-# Raw media and heavy exports should live in the project workspace, not in git history.
+# Local agent/editor state.
+.agents/
+.claude/
+.codex/
+
+# Heavy project media and source exports should not be committed.
 *.jpg
 *.jpeg
 *.png
@@ -23,7 +28,7 @@
 *.psd
 *.ai
 
-# Allow lightweight documentation and indexes.
+# Keep lightweight project contracts and indexes.
 !*.md
 !*.txt
 !*.csv

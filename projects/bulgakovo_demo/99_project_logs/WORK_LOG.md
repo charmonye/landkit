@@ -1,0 +1,12 @@
+# Work Log
+
+One row per meaningful work session. Do not write a transcript.
+
+| Date | Author | Stage | Work done | Files | Risks / gaps | Next step |
+|---|---|---|---|---|---|---|
+| 2026-04-27 | designer | 01, 04 | site visit, photos taken (13 shots + 2 measured plans), first AI concepts generated in 3 services (8 images total) | before/*.jpg, razmery/*.jpg, AI/*.jpg+png | prompts not saved, no structured log, no brief | structure the data, fill brief |
+| 2026-05-05 | agent | 00-04 | migrated raw data into landkit structure. Filled PROJECT_CARD, BRIEF, SITE_ANALYSIS, PHOTO_INDEX, GENERATION_LOG, SHORTLIST. Identified missing photos and open client questions. | all stage 00-04 files | many client fields unknown, no AI-ready base plan, old prompts lost | present shortlist to client, collect answers to open questions |
+| 2026-05-05 | agent | kit demo | clarified demo status and service scope language. Updated demo README, scope fields, documentation checklist, delivery rules, and handoff so the project does not look falsely complete. | README.md, PROJECT_INDEX.md, PROJECT_CARD.md, documentation/delivery files, skills, HANDOFF.md | service scope still not confirmed; documentation and delivery remain outside current demo completion | use demo as stage-04 example, then continue with client feedback and AI-ready base plan |
+| 2026-05-05 | agent | kit demo | marked stage `04_ai_concepts` as the active demo boundary and labeled delivery files as future-stage structure only. | 04_ai_concepts/README.md, 09_delivery/README.md, 09_delivery/DELIVERY_CHECKLIST.md, HANDOFF.md | demo still has no approval, CAD base, or delivery package | keep using this project only as a stage-04 example |
+| 2026-05-05 | agent | kit demo | synced demo stage README files with template compact gates for stages `00-03` and `05-09`. | stage README files, WORK_LOG.md | demo remains intentionally stopped at `04_ai_concepts`; later-stage gates are structural examples only | recheck backlog before cleaning it |
+| 2026-05-05 | agent | kit demo | aligned demo with kit rounds 2-4: dashboard index, iteration flow, compact gate on active stage, stronger generation log guidance, prompt metadata, and separated roles for START_HERE/PROJECT_INDEX/AGENTS/FLOW. | PROJECT_INDEX.md, FLOW.md, START_HERE.md, AGENTS.md, 04_ai_concepts, 90_prompt_library, skills, VERSION, CHANGELOG.md | demo remains a stage-04 example; service scope and approval are still missing | present shortlist, collect feedback, then prepare AI-ready base plan if the real project continues |
